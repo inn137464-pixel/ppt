@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>정치부 박스기사 작성 양식</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#edf0f3;color:#142536;font:16px/1.55 "맑은 고딕","Apple SD Gothic Neo",sans-serif}
+main{max-width:1040px;margin:auto;padding:24px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:16px;color:#465563;font-size:.875rem}
+button{font:inherit;cursor:pointer;color:white;background:#122d42;border:0;border-radius:5px;padding:8px 14px;white-space:nowrap}
+.page{background:white;border-top:6px solid #14796c;padding:clamp(22px,5vw,52px);margin-bottom:24px}
+header{border-bottom:1px solid #bccbd1;padding-bottom:17px;margin-bottom:22px}
+.kicker{font-size:.85rem;font-weight:bold;color:#12665b;letter-spacing:.08em}
+h1,h2,p{margin:0}
+h1{font-size:clamp(25px,4vw,39px);letter-spacing:-.055em;line-height:1.25;margin:6px 0 8px}
+h2{font-size:1rem;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px}
+.wide{grid-column:1/-1}
+.field{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f6f6;border-left:3px solid #a0bab7;padding:9px 12px;color:#364a57;min-height:42px}
+.field:focus{outline:2px solid #14796c;outline-offset:2px}
+small{display:block;color:#485e6b;margin-top:4px}
+footer{margin-top:21px;border-top:1px solid #bccbd1;padding-top:10px;font-size:.83rem;color:#465563}
+@media(max-width:640px){.grid{grid-template-columns:1fr}main{padding:12px}}
+@page{size:A4 landscape;margin:10mm}
+@media print{body{background:white}main{max-width:none;padding:0}nav{display:none}.page{padding:7mm 9mm;margin:0;break-after:page}.page:last-child{break-after:auto}.grid{grid-template-columns:1fr 1fr;gap:3.5mm 7mm}h1{font-size:25pt}body{font-size:10pt}header{padding-bottom:3mm;margin-bottom:4mm}.field{padding:1.5mm 3mm;min-height:0;border-left:1px solid #8ba9a6}footer{margin-top:4mm}.page .grid>section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="문서 도구"><span>회색 칸을 눌러 수정하세요. 편집본을 보관하려면 PDF로 저장하세요.</span><button type="button" onclick="window.print()">인쇄 · PDF 저장</button></nav>
+<article class="page" aria-labelledby="first">
+<header><p class="kicker">뉴스피릿 정치부 / 박스기사 1</p><h1 id="first">제목·리드와 쟁점</h1><p>오늘 무엇이 달라졌고, 왜 지금 짚어야 하는지 보여줍니다.</p></header>
+<div class="grid">
+<section class="wide"><h2 id="headline">제목</h2><div class="field" contenteditable="plaintext-only" role="textbox" aria-labelledby="headline">[박스] [오늘의 변화]…[핵심 쟁점 또는 남은 결정]</div></section>
+<section class="wide"><h2 id="deck">부제</h2><div class="field" contenteditable="plaintext-only" role="textbox" aria-labelledby="deck">[핵심 조치와 현재 단계] / [여야 또는 이해당사자의 입장이 갈리는 지점]</div></section>
+<section class="wide"><h2 id="lead">리드</h2><div class="field" contenteditable="plaintext-only" role="textbox" aria-labelledby="lead">[날짜] [주체]가 [결정·행동]했다. 이로써 [달라지는 점]이 쟁점으로 떠올랐다.</div><small>첫 문장은 확인된 변화로 시작하고, 둘째 문장에 파장이나 남은 결정을 담습니다.</small></section>
+<section><h2 id="background">중간제목 1 · 여기까지 온 배경</h2><div class="field" contenteditable="plaintext-only" role="textbox" aria-labelledby="background">[논의의 출발점] → [직전 경과] → [현재 절차]</div></section>
+<section><h2 id="issue">중간제목 2 · 입장이 갈리는 이유</h2><div class="field" contenteditable="plaintext-only" role="textbox" aria-labelledby="issue">[쟁점 한 가지]와 [당사자별 주장·근거]</div></section>
+</div>
+<footer>작성 기준 [YYYY.MM.DD HH:MM KST]　/　기자 [이름]</footer>
+</article>
+<article class="page" aria-labelledby="second">
+<header><p class="kicker">뉴스피릿 정치부 / 박스기사 2</p><h1 id="second">당사자 입장과 후속 일정</h1><p>같은 쟁점에 대한 답변을 대조하고, 다음 절차와 남은 변수로 마무리합니다.</p></header>
+<div class="grid">
+<section><h2 id="side-a">추진 측 입장</h2><div class="field" contenteditable="plaintext-only" role="textbox" aria-labelledby="side-a">[이름·직책] [주장 또는 직접 인용]
+[제시한 근거와 발언 일시]</div></section>
+<section><h2 id="side-b">반대·우려 측 입장</h2><div class="field" contenteditable="plaintext-only" role="textbox" aria-labelledby="side-b">[이름·직책] [반론 또는 직접 인용]
+[제시한 근거와 발언 일시]</div></section>
+<section><h2 id="impact">영향과 검증</h2><div class="field" contenteditable="plaintext-only" role="textbox" aria-labelledby="impact">[누가 영향을 받나] / [원문으로 확인한 조항·수치] / [엇갈리거나 확인이 필요한 대목]</div></section>
+<section><h2 id="next">향후 일정과 변수</h2><div class="field" contenteditable="plaintext-only" role="textbox" aria-labelledby="next">[날짜·주체·다음 절차] / [확정·예정 여부] / [결과를 바꿀 쟁점]</div></section>
+<section class="wide"><h2 id="sources">출처</h2><div class="field" contenteditable="plaintext-only" role="textbox" aria-labelledby="sources">[기관명·공식 자료명·공개일·URL] / [인터뷰 대상·일시] / [교차 확인 자료]</div></section>
+</div>
+<footer>송고 전 확인　□ 직함·날짜·수치 대조　□ 인용 원문 확인　□ 반론 요청 및 답변 상태 확인</footer>
+</article>
+</main>
+</body>
+</html>
